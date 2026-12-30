@@ -1,6 +1,6 @@
 ## Hi, I'm Michał 👋
 
-an **IT Project Manager** who combines PM, BA, and QA through discovery → delivery → validation.
+an **IT Project Manager and Business Analyst** who takes projects from discovery, through delivery, to validation.
 
 - **Discovery & requirements:** workshops and discovery; Product Requirements Documents (PRDs), product phasing (MVP vs later), dependencies; backlog and priorities, user stories, use cases and acceptance criteria that are clear enough to estimate, implement, and verify.  
 - **Delivery:** scope and trade-offs, budget, schedule, risks, changes; stakeholders management; Jira/Confluence setup and administration; pre-sales.  
@@ -8,16 +8,16 @@ an **IT Project Manager** who combines PM, BA, and QA through discovery → deli
 
 ### What people say
 - **Discovery and analysis:** a "rare combination of project management, business analysis and product discovery skills" - **Marek Petrykowski**, CEO, SoftKraft
-- **Ownership and automation:** takes responsibility, follows things through and automates repetitive work, such as reports and Slack / Jira notifications - **Mateusz Gołuch**, Head of Service Delivery, SoftKraft (my direct manager)
+- **Ownership and automation:** takes responsibility, follows things through and automates repetitive work, such as reports and Slack / Jira notifications - **Mateusz Gołuch**, Head of Service Delivery, SoftKraft (my direct manager at the time)
 - **Difficult projects:** helped stabilise a mission-critical project in its recovery phase and kept priorities clear - **Mac Lisowski**, CTO, VAST
 - **Coordination:** connected decisions between three organisations, with a fixed launch date - **Marcin Sołodki**, Business Developer, Żak · Edukom (client)
 
 [All recommendations on LinkedIn →](https://www.linkedin.com/in/pmmichalnowak/details/recommendations/)
 
 ### Track record
-- **~4 years as a Project Manager / Business Analyst / Quality Assurance in IT (currently):** client-facing software-house work, **several projects and deliveries in parallel**.  
+- **~4.5 years as an IT Project Manager and Business Analyst (currently):** client-facing software-house work, **several projects and deliveries in parallel**, with some hands-on testing along the way.  
 - **3 years as a Project Manager in automotive:** sole PM for **two production plants**; **multiple parallel projects** as well, including one programme with **70+ product references**; **on-site** customer residence.  
-- **3 years — Methods engineer / trainee:** plant-side project launches and changes.
+- **3 years coordinating technical projects in automotive manufacturing (Methods Engineer / trainee):** launches of new machines and changes to production lines, from specification and budget to testing and acceptance.
 
 ### Selected domains
 - **SaaS — gym chain management** · [Impulso Fitness](https://impulsofitness.com/)  
