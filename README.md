@@ -166,11 +166,8 @@ an **IT Project Manager and Business Analyst** who takes projects from discovery
 - **Italian:** B1/B2 (communicative)
 
 ### Tools & Tech
-- **Delivery & work management:** Jira (setup and Admin), Confluence (setup and Admin), ClickUp, Notion, G Suite
-- **AI tools:** Cursor, Claude, ChatGPT, Gemini
+- **AI:** Claude Code (own skills and agents for requirements, planning and reporting), Cursor, ChatGPT, Gemini
 - **Automation:** Google Apps Script, Make.com
-- **QA:** Postman, Swagger, TestRail
-- **Design:** Figma, Canva
-- **Diagrams:** Miro, Whimsical
-- **Repo:** **GitHub**, Git
-- **Productivity:** TypeDesk, MacWhisper, WisprFlow, Todoist, Radio Italia 🇮🇹
+- **Delivery & work management:** Jira and Confluence (setup and admin), ClickUp, Notion, Google Workspace
+- **Design & diagrams:** Figma, Miro, Whimsical, Canva
+- **Testing & code:** Postman, Swagger, TestRail, Git, GitHub
