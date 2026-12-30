@@ -15,7 +15,7 @@ an **IT Project Manager and Business Analyst** who takes projects from discovery
 [All recommendations on LinkedIn →](https://www.linkedin.com/in/pmmichalnowak/details/recommendations/)
 
 ### Track record
-- **~4.5 years as an IT Project Manager and Business Analyst (currently):** client-facing software-house work, **several projects and deliveries in parallel**, with some hands-on testing along the way.  
+- **~4.5 years as an IT Project Manager and Business Analyst (currently):** a travel product for Saudi Arabia, and before that client-facing software-house work with **several projects and deliveries in parallel** and some hands-on testing along the way.  
 - **3 years as a Project Manager in automotive:** sole PM for **two production plants**; **multiple parallel projects** as well, including one programme with **70+ product references**; **on-site** customer residence.  
 - **3 years coordinating technical projects in automotive manufacturing (Methods Engineer / trainee):** launches of new machines and changes to production lines, from specification and budget to testing and acceptance.
 
