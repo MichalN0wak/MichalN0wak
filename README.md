@@ -20,7 +20,7 @@ an **IT Project Manager and Business Analyst** who takes projects from discovery
 - **3 years coordinating technical projects in automotive manufacturing (Methods Engineer / trainee):** launches of new machines and changes to production lines, from specification and budget to testing and acceptance.
 
 ### Selected domains
-- **Travel & rail ticketing - all Saudi railways in one app, with rides, car rental, meals and other extras** · [Masi - mobile app](https://apps.apple.com/sa/app/masi-trains-more/id6809328945) · [Masi - web](https://masiapp.com/) · *current project*  
+- **Travel & rail ticketing - all Saudi railways in one app (& much more)** · [Masi - mobile app](https://apps.apple.com/sa/app/masi-trains-more/id6809328945) · [Masi - web](https://masiapp.com/) · *current project*  
   ![Web](https://img.shields.io/static/v1?label=&message=Web&color=007ec6&style=flat-square) ![Mobile](https://img.shields.io/static/v1?label=&message=Mobile&color=44cc11&style=flat-square) ![Saudi Arabia](https://img.shields.io/static/v1?label=&message=Saudi%20Arabia&color=dfb317&style=flat-square)
 - **SaaS — gym chain management** · [Impulso Fitness](https://impulsofitness.com/)  
   ![Web](https://img.shields.io/static/v1?label=&message=Web&color=007ec6&style=flat-square) ![Guatemala](https://img.shields.io/static/v1?label=&message=Guatemala&color=dfb317&style=flat-square)
