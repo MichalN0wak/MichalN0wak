@@ -171,3 +171,7 @@ an **IT Project Manager and Business Analyst** who takes projects from discovery
 - **Delivery & work management:** Jira and Confluence (setup and admin), ClickUp, Notion, Google Workspace
 - **Design & diagrams:** Figma, Miro, Whimsical, Canva
 - **Testing & code:** Postman, Swagger, TestRail, Git, GitHub
+
+---
+
+*Turning coffee ☕ and Radio Italia 🇮🇹 into clear requirements.*
