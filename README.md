@@ -79,9 +79,6 @@ an **IT Project Manager** who combines PM, BA, and QA through discovery → deli
 
 - **EdTech & e-learning** · Polska Fundacja Przedsiębiorczości  
   ![Web](https://img.shields.io/static/v1?label=&message=Web&color=007ec6&style=flat-square) ![Poland](https://img.shields.io/static/v1?label=&message=Poland&color=dfb317&style=flat-square)
-  <details>
-
-  </details>
 - **Time-critical event platforms** · [Trick or Treat Map](https://www.trickortreatmap.com/)  
   ![Web](https://img.shields.io/static/v1?label=&message=Web&color=007ec6&style=flat-square) ![UK](https://img.shields.io/static/v1?label=&message=UK&color=dfb317&style=flat-square)
   <details>
@@ -143,7 +140,7 @@ an **IT Project Manager** who combines PM, BA, and QA through discovery → deli
   </details>
 
   <details>
-  <summary>👉 <strong>client recommendation from Škoda</strong> (EN) — <em>Expand</em></summary>
+  <summary>👉 <strong>Client recommendation from Škoda</strong> (EN) — <em>Expand</em></summary>
 
   [Full recommendation on LinkedIn →](https://www.linkedin.com/in/pmmichalnowak/details/recommendations/)
 
