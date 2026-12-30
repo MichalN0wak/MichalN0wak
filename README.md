@@ -6,6 +6,14 @@ an **IT Project Manager** who combines PM, BA, and QA through discovery → deli
 - **Delivery:** scope and trade-offs, budget, schedule, risks, changes; stakeholders management; Jira/Confluence setup and administration; pre-sales.  
 - **Validation:** manual testing, API testing, sign-off against the agreed specification.
 
+### What people say
+- **Discovery and analysis:** a "rare combination of project management, business analysis and product discovery skills" - **Marek Petrykowski**, CEO, SoftKraft
+- **Ownership and automation:** takes responsibility, follows things through and automates repetitive work, such as reports and Slack / Jira notifications - **Mateusz Gołuch**, Head of Service Delivery, SoftKraft (my direct manager)
+- **Difficult projects:** helped stabilise a mission-critical project in its recovery phase and kept priorities clear - **Mac Lisowski**, CTO, VAST
+- **Coordination:** connected decisions between three organisations, with a fixed launch date - **Marcin Sołodki**, Business Developer, Żak · Edukom (client)
+
+[All recommendations on LinkedIn →](https://www.linkedin.com/in/pmmichalnowak/details/recommendations/)
+
 ### Track record
 - **~4 years as a Project Manager / Business Analyst / Quality Assurance in IT (currently):** client-facing software-house work, **several projects and deliveries in parallel**.  
 - **3 years as a Project Manager in automotive:** sole PM for **two production plants**; **multiple parallel projects** as well, including one programme with **70+ product references**; **on-site** customer residence.  
@@ -40,8 +48,6 @@ an **IT Project Manager** who combines PM, BA, and QA through discovery → deli
   > Miałam przyjemność współpracować z Michałem przy projekcie mobile SDK i z pełnym przekonaniem mogę polecić go jako Project Managera.
   >
   > Michał wykazywał się niezwykłą organizacją i umiejętnością zarządzania projektami. Każdy etap pracy był dokładnie zaplanowany, a zadania rozliczone w sposób klarowny i terminowy. Michała podejście i dokładność pozwalały zespołowi działać efektywnie oraz zgodnie z harmonogramem. 
-  >
-  > Każdy etap pracy był dokładnie zaplanowany, a zadania rozliczone klarownie i terminowo. Michała podejście i dokładność pozwalału zespołowi działać efektywnie i zgodnie z harmonogramem.
   >
   > Co więcej, Michał zawsze dbał o jasną komunikację i trzymał rękę na pulsie, zapewniając, że projekt zmierza we właściwym kierunku. Dzięki temu nasze działania były spójne, a wyznaczone cele osiągane zgodnie z założonymi terminami.
   >
@@ -129,11 +135,11 @@ an **IT Project Manager** who combines PM, BA, and QA through discovery → deli
 
   [Full recommendation on LinkedIn →](https://www.linkedin.com/in/pmmichalnowak/details/recommendations/)
 
-  > I had the pleasure of working closely with Michał on a major automotive project preparing production for a new VW model. Throughout our collaboration, he showed a calm, thoughtful approach and a natural ability to bring people together around shared goals.
+  > I had the pleasure of working closely with Michał on a major automotive project preparing production for a new VW model. Throughout our time together, he showed a calm, thoughtful approach and a natural ability to bring people together around shared goals.
   >
-  > He was always well prepared and open in discussing risks and challenges, doing so in a constructive, solution-oriented way that made cooperation smooth and effective. Even in demanding phases, he remained supportive, professional, and reliable.
+  > Michał was always well prepared and open in discussing risks or challenges, but he did so in a constructive, solution‑oriented way that made cooperation smooth and pleasant. He built positive working relationships with ease and maintained a supportive, professional attitude, even when the project became demanding.
   >
-  > What stood out most was his genuine engagement, strong sense of responsibility, and steady presence that helped complex projects move forward effectively.
+  > What stood out most to me was his reliability, genuine engagement, and strong sense of responsibility. Based on our collaboration, I can confidently say that Michał brings not only solid coordination skills and stakeholder awareness, but also a warm, steady presence that helps complex projects move forward effectively.
   >
   > — **Sebastian Wedman**, Supplier Readiness Management, **Volkswagen Poznań** · Mar 2026
 
